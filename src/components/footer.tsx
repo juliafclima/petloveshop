@@ -44,7 +44,7 @@ export function Footer() {
                   quality={100}
                   style={{ width: "auto", height: "auto" }}
                   className="object-contain"
-                  data-aos="zoom-in" 
+                  data-aos="zoom-in"
                 />
               </div>
             ))}
@@ -96,6 +96,18 @@ export function Footer() {
             </div>
           </div>
         </footer>
+        <p className="text-center text-sm text-white/70 bg-black/20 py-4 rounded">
+          Desenvolvido por {""}
+          <a
+            href="https://www.linkedin.com/in/juliafclima/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline hover:text-white"
+          >
+            Júlia Lima {""}
+          </a>
+          &#169; 2024
+        </p>
       </div>
     </section>
   );
