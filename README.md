@@ -17,6 +17,7 @@ Esta é uma landing page que apresenta serviços, depoimentos e informações de
 ### Print da aplicação
 
 <img src="Captura de tela.jpeg" alt="Print da aplicação">
+<img src="captura de tela_celular.png" alt="Print da aplicação">
 
 ## Requisitos
 
