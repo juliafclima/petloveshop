@@ -11,7 +11,10 @@ export function About() {
     <section className="bg-[#fdfec] py-16">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ">
-          <div className="relative">
+          <div
+            className="relative"
+            data-aos="fade-up-right"
+          >
             <div className="relative w-full h-[400px] rounded-3xl overflow-hidden">
               <Image
                 src={about1Img}
@@ -23,7 +26,10 @@ export function About() {
               />
             </div>
 
-            <div className="absolute w-40 h-40 right-4 -bottom-8 rounded-lg border-4 overflow-hidden border-white">
+            <div
+              className="absolute w-40 h-40 right-4 -bottom-8 rounded-lg border-4 overflow-hidden border-white"
+              data-aos="fade-up"
+            >
               <Image
                 src={about2Img}
                 alt="Foto de um gato"
@@ -34,8 +40,11 @@ export function About() {
             </div>
           </div>
 
-          <div className="space-y-6 mt-10">
-            <h2 className="text-4xl font-bold">SOBRE</h2>
+          <div
+            className="space-y-6 mt-10"
+            data-aos="fade-up-left"
+          >
+            <h2 className="text-4xl font-bold">Sobre</h2>
             <p>
               O Pet Love Shop é mais do que apenas uma loja de produtos para
               animais; é um espaço dedicado ao amor, saúde e bem-estar do seu
@@ -46,14 +55,14 @@ export function About() {
 
             <ul className="space-y-4">
               <li className="flex items-center gap-2">
-                <Check className="text-red-500" /> Aberto desde 2005
+                <Check className="text-red-500" /> Aberto desde 2005.
               </li>
               <li className="flex items-center gap-2">
                 <Check className="text-red-500" /> Equipe com mais de 10
-                veterinarios
+                veterinários.
               </li>
               <li className="flex items-center gap-2">
-                <Check className="text-red-500" /> Qualidade é nossa prioridade
+                <Check className="text-red-500" /> Qualidade é nossa prioridade.
               </li>
             </ul>
 

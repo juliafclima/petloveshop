@@ -5,7 +5,7 @@ export function Link({
   colorBg = "#e84c3d",
   href = "https://wa.me/5524988657087?text=Olá, vim pelo site e gostaria de saber mais sobre seus serviços.",
   label = "WhatsApp",
-  icon = <WhatsappLogo className={`w-5 h-5 text-${colorIcon}`} />
+  icon = <WhatsappLogo className={`w-5 h-5 text-${colorIcon}`} />,
 }: {
   colorIcon?: string;
   colorBg?: string;
@@ -20,6 +20,7 @@ export function Link({
       className={`px-5 py-2 rounded-md font-semibold flex items-center justify-center w-fit gap-2 text-${colorIcon}`}
       rel="noopener noreferrer"
       target="_blank"
+      data-aos="fade-up"
     >
       {icon}
       {label}

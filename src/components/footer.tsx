@@ -44,6 +44,7 @@ export function Footer() {
                   quality={100}
                   style={{ width: "auto", height: "auto" }}
                   className="object-contain"
+                  data-aos="zoom-in" 
                 />
               </div>
             ))}
