@@ -106,7 +106,7 @@ export function Footer() {
           >
             Júlia Lima {""}
           </a>
-          &#169; 2024
+          &#169; 2025
         </p>
       </div>
     </section>
