@@ -4,8 +4,8 @@ export function Link({
   colorIcon = "white",
   colorBg = "#e84c3d",
   href,
-  label = "Contato via WhatsApp",
-  icon = <WhatsappLogo className={`w-5 h-5 text-${colorIcon}`} />,
+  label = "WhatsApp",
+  icon = <WhatsappLogo className={`w-5 h-5 text-${colorIcon}`} />
 }: {
   colorIcon?: string;
   colorBg?: string;
@@ -16,7 +16,8 @@ export function Link({
   return (
     <a
       href={href}
-      className={`bg-[${colorBg}] px-5 py-2 rounded-md font-semibold flex items-center justify-center w-fit gap-2 text-${colorIcon}`}
+      style={{ backgroundColor: colorBg }}
+      className={`px-5 py-2 rounded-md font-semibold flex items-center justify-center w-fit gap-2 text-${colorIcon}`}
       rel="noopener noreferrer"
     >
       {icon}

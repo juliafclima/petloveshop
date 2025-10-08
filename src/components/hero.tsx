@@ -26,11 +26,11 @@ export function Hero() {
               Seu pet merece cuidado, carinho e atenção
             </h1>
             <p className="lg:text-lg">
-              Aqui na PetLoveShop, você encontra os melhores serviços para
+              Aqui na Pet Love Shop, você encontra os melhores serviços para
               garantir o bem-estar e a felicidade do seu amigo de quatro patas
             </p>
 
-            <Link colorBg="#4CAF50" href="#" />
+            <Link href="#" colorBg="#4caf50" />
 
             <div className="mt-8 flex">
               <p className="text-sm mb-4">
