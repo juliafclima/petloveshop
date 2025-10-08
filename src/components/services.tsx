@@ -104,7 +104,7 @@ export function Services() {
                         <span>{service.duration}</span>
                       </div>
 
-                      <Link href="#" colorBg="transparent" />
+                      <Link colorBg="transparent" />
                     </div>
                   </article>
                 </div>

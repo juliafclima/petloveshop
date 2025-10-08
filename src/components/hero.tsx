@@ -30,7 +30,7 @@ export function Hero() {
               garantir o bem-estar e a felicidade do seu amigo de quatro patas
             </p>
 
-            <Link href="#" colorBg="#4caf50" />
+            <Link colorBg="#4caf50" />
 
             <div className="mt-8 flex">
               <p className="text-sm mb-4">

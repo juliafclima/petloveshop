@@ -58,9 +58,9 @@ export function About() {
             </ul>
 
             <div className="flex gap-2">
-              <Link href="#" />
+              <Link />
               <Link
-                href="#"
+                href="https://maps.google.com/"
                 label="Endereço da loja"
                 icon={<MapPinAreaIcon />}
                 colorBg="transparent"
