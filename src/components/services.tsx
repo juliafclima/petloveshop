@@ -78,7 +78,7 @@ export function Services() {
             <div className="flex">
               {services.map((service, index) => (
                 <div
-                  className="flex-[0_0_100%] min-w-0 md:flex-[0_0_calc(100%/3)] px-3"
+                  className="flex-[0_0_100%] min-w-0 md:flex-[0_0_calc(100%/2)] px-3"
                   key={index}
                 >
                   <article className="bg-[#1e293b] text-white rounded-2xl p-6 space-y-4 w-full h-full flex flex-col">

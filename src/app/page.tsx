@@ -1,6 +1,7 @@
 import { Services } from "@/components/services";
-import { About } from "../components/about";
-import { Hero } from "../components/hero";
+import { About } from "@/components/about";
+import { Hero } from "@/components/hero";
+import { Testimonials } from "@/components/testimonials";
 
 export default async function Home() {
   return (
@@ -8,6 +9,7 @@ export default async function Home() {
       <Hero />
       <About />
       <Services />
+      <Testimonials />
     </div>
   );
 }
